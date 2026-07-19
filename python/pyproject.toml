@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel", "Cython", "numpy", "picobuild"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tv_research"
+description = "OFIF + KCBands backtest with Cython-accelerated autoresearch loop."
+license = "BSD-3-Clause"
+requires-python = ">=3.14"
+version = "0.2.0"
+dependencies = [
+    "numpy",
+    "pyarrow",
+    "python-dotenv",
+]
+
+[tool.uv.extra-build-dependencies]
+tv_research = ["numpy", "Cython", "picobuild", "setuptools", "wheel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+notebooks = ["matplotlib", "jupyter", "ipykernel"]

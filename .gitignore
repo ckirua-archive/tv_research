@@ -1,0 +1,25 @@
+# Runtime outputs (see results/README.md)
+results/*
+!results/README.md
+
+# Legacy root-level logs (migrated to results/)
+run.log
+research.log
+research.pid
+results.tsv
+results_*.tsv
+
+# Local data caches (repo root only)
+/data/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.python-version
+uv.lock
+
+# Cython build artifacts
+python/build/
+python/src/tv_research/**/*.so
+python/src/tv_research/**/*.c
